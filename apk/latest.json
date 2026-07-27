@@ -1,18 +1,12 @@
 {
-  "version": "1.1.0",
-  "versionCode": 4,
+  "version": "1.2.0",
+  "versionCode": 5,
   "apk": "apk/latest.apk",
   "apkUrl": "https://github.com/elagin/azsradar-site/releases/latest/download/azsradar.apk",
   "releasePageUrl": "https://github.com/elagin/azsradar-site/releases/latest",
   "required": false,
-  "publishedAt": "2026-07-18T22:00:00Z",
+  "publishedAt": "2026-07-27T16:00:00Z",
   "changes": [
-    "В фильтр добавлено время актуальности данных",
-    "На карточках АЗС в главном экране отображается общее время обновления информации",
-    "Добавлено уведомление о новой версии на экран списка АЗС и карту",
-    "Доработана встроенная помощь",
-    "Изменился список карт",
-    "Исправлены переходы между экранами"
   ]
 }
 
